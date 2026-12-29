@@ -87,7 +87,7 @@ If you already ran OCR, select related lines in the non-English correction view 
 | 英语词书 · Exam references | Browse CET-4, CET-6 or IELTS and collect individual entries into a book. CET-6 includes the CET-4 foundation. Adjust recommendation level and count in settings. These are reference tags, not an official current syllabus. |
 | 联想图 · Associations | Switch an English book to graph view, explore neighbors or change the center. Save a central word, then add a personal connection, drag a link, edit its label or mnemonic, remove it, undo or redo. Reference edges are read-only. Confirm suggestions before saving. Export or preview a personal graph JSON separately, up to 5 MB. |
 | 英语辨词 · Practice | Prepare at least two single words with distinguishable meanings. Choose books, direction, group size, balanced, random, mistakes or new words and optionally exclude mastered items. Correct answers influence scheduling. Mastery is a separate decision. |
-| 复习 · Review | Choose the subject, recall before revealing, then rate your answer. Reset an individual item’s learning progress to return it to review. |
+| 复习 · Review | Choose the subject, recall before revealing, then rate your answer. The review reset returns all entries across subjects to review and keeps lookup counts. |
 | 设置与数据 · Settings | Change appearance, voice, speech rate or recommendations. Reopen the usage guide, manage models, locate your data directory, export or restore, clear caches and reset counters or study progress separately. |
 
 | Reference vocabulary | Practice with too few eligible single words |
